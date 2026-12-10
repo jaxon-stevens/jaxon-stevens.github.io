@@ -1,0 +1,3 @@
+/* Project-only layout overrides. Shared colors and typography live in style.css. */
+.documentation { margin-top: 24px; }
+main > section:first-of-type { margin-top: 24px; }

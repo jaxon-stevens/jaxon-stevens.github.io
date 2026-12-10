@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <title>
+   Automated tire sorting | Jaxon Stevens
+  </title>
+  <link href="../css/style.css" rel="stylesheet"/>
+  <link href="../css/projects.css" rel="stylesheet"/>
+ </head>
+ <body>
+  <nav>
+   <a class="mono" href="../index.html">
+    JS // ENGINEERING
+   </a>
+   <div>
+    <a href="../index.html#projects">
+     All projects
+    </a>
+    <a href="../index.html#skills">
+     Skills
+    </a>
+    <a href="../index.html#about">
+     About
+    </a>
+   </div>
+  </nav>
+  <main>
+   <a href="../index.html#projects">
+    ← Project index
+   </a>
+   <section id="tire-project">
+    <small>
+     PROJECT 01 / MATERIAL HANDLING
+    </small>
+    <h2>
+     Automated tire sorting
+    </h2>
+    <p>
+     Design a conveyor control system that retains each inspected tire's classification as it travels through eight zones.
+    </p>
+    <div class="project-body">
+     <div>
+      <h3>
+       Control architecture
+      </h3>
+      <ul>
+       <li>
+        Three Boolean arrays track blackwall, whitewall and rejected tires.
+       </li>
+       <li>
+        A selector switch classifies the tire; a pushbutton commits the selection.
+       </li>
+       <li>
+        A five-second conveyor cycle advances the tracked positions.
+       </li>
+       <li>
+        New selections are inhibited during conveyor motion.
+       </li>
+      </ul>
+     </div>
+     <div>
+      <h3>
+       Operator interface
+      </h3>
+      <p>
+       Eight-zone visualization, tire classification counters, conveyor status and alarm controls.
+      </p>
+      <p>
+       Tools: Productivity Suite, PLC ladder logic and C-more HMI.
+      </p>
+      <small>
+       DOCUMENTATION / SCREENSHOTS PENDING
+      </small>
+     </div>
+    </div>
+    <div class="demo" id="demo">
+     <small>
+      INTERACTIVE / BROWSER SIMULATION
+     </small>
+     <h3>
+      Conveyor control demonstrator
+     </h3>
+     <p>
+      Choose a tire type and start a five-second indexing cycle. Repeat to move tires toward their assigned diverters. Empty cycles allow the line to be cleared.
+     </p>
+     <div class="controls">
+      <label for="type">
+       Inspector selection
+      </label>
+      <select id="type">
+       <option value="black">
+        Blackwall
+       </option>
+       <option value="white">
+        Whitewall
+       </option>
+       <option value="reject">
+        Reject
+       </option>
+       <option value="">
+        Empty cycle
+       </option>
+      </select>
+      <button id="start">
+       Start conveyor
+      </button>
+      <button id="reset">
+       Reset demo
+      </button>
+     </div>
+     <div aria-label="Eight conveyor zones" class="zones" id="zones">
+     </div>
+     <div class="status" id="status" role="status">
+      READY / Conveyor stopped
+     </div>
+     <div class="readouts">
+      <span>
+       Blackwall
+       <strong id="black">
+        0
+       </strong>
+      </span>
+      <span>
+       Whitewall
+       <strong id="white">
+        0
+       </strong>
+      </span>
+      <span>
+       Reject
+       <strong id="reject">
+        0
+       </strong>
+      </span>
+     </div>
+     <p>
+      <small>
+       SIMULATION NOTE
+      </small>
+      Simplified indexing model; assumes blackwall routes at Z6, whitewall at Z7 and reject at Z8. Counters represent diverted tires. This is not the original PLC program or a validated machine model.
+     </p>
+    </div>
+   </section>
+   <section class="documentation">
+    <small>
+     PROJECT FILES
+    </small>
+    <h2>
+     Supporting documentation
+    </h2>
+    <p>
+     Lab reports, screenshots and source files will be added when available.
+    </p>
+    <!-- Add verified files here using ../assets/reports/filename.pdf or ../assets/images/filename.png -->
+   </section>
+  </main>
+  <footer>
+   Jaxon Stevens / Engineering portfolio
+  </footer>
+  <script defer="" src="../js/tire-sorting.js">
+  </script>
+ </body>
+</html>
