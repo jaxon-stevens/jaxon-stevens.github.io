@@ -1,0 +1,215 @@
+{
+  "gpa": "3.38",
+  "gpaLabel": "APE degree audit GPA \u00b7 December 2026",
+  "graduation": "2029",
+  "upcomingTerm": "Spring 2027",
+  "upcomingStatus": "Planned",
+  "upcoming": [
+    {
+      "title": "Advanced PLC Programming",
+      "courses": [
+        {
+          "code": "MTRN 2350",
+          "title": "Advanced PLC Programming",
+          "credits": 2
+        },
+        {
+          "code": "MTRN 2355",
+          "title": "Advanced PLC Programming Lab",
+          "credits": 2
+        }
+      ],
+      "description": "Industrial automation and advanced control programming."
+    },
+    {
+      "title": "Sensors & Actuators",
+      "courses": [
+        {
+          "code": "MECH 2250",
+          "title": "Sensors & Actuators",
+          "credits": 3
+        }
+      ],
+      "description": "Sensing, instrumentation and actuation."
+    },
+    {
+      "title": "Fluid Power Systems",
+      "courses": [
+        {
+          "code": "MTRN 3400",
+          "title": "Fluid Power Systems",
+          "credits": 1
+        },
+        {
+          "code": "MTRN 3405",
+          "title": "Fluid Power Systems Lab",
+          "credits": 2
+        }
+      ],
+      "description": "Hydraulic and pneumatic systems."
+    },
+    {
+      "title": "College Physics I",
+      "courses": [
+        {
+          "code": "PHYS 2010",
+          "title": "College Physics I",
+          "credits": 4
+        },
+        {
+          "code": "PHYS 2015",
+          "title": "College Physics I Lab",
+          "credits": 1
+        }
+      ],
+      "description": "Physical foundations for engineering analysis."
+    }
+  ],
+  "completed": [
+    {
+      "category": "Industrial automation & controls",
+      "courses": [
+        {
+          "term": "Fall 2026",
+          "code": "MTRN 2300",
+          "title": "Intro to PLCs",
+          "status": "Completed"
+        },
+        {
+          "term": "Fall 2026",
+          "code": "MTRN 2305",
+          "title": "Intro to PLCs Lab",
+          "status": "Completed"
+        },
+        {
+          "term": "Fall 2026",
+          "code": "MTRN 2200",
+          "title": "Industrial Wiring",
+          "status": "Completed"
+        },
+        {
+          "term": "Fall 2026",
+          "code": "MTRN 2205",
+          "title": "Industrial Wiring Lab",
+          "status": "Completed"
+        }
+      ]
+    },
+    {
+      "category": "Electrical engineering & mathematics",
+      "courses": [
+        {
+          "term": "Fall 2026",
+          "code": "ECE 2210",
+          "title": "Circuits I",
+          "status": "Grade pending"
+        },
+        {
+          "term": "Fall 2026",
+          "code": "ECE 2215",
+          "title": "Circuits I Lab",
+          "status": "Completed"
+        },
+        {
+          "term": "Fall 2026",
+          "code": "ENGR 2050",
+          "title": "Engineering Math",
+          "status": "Completed"
+        },
+        {
+          "term": "Spring 2026",
+          "code": "MATH 1210",
+          "title": "Calculus I",
+          "status": "Completed"
+        },
+        {
+          "term": "Fall 2024",
+          "code": "MATH 1060",
+          "title": "Trigonometry",
+          "status": "Completed"
+        },
+        {
+          "term": "Spring 2024",
+          "code": "MATH 1050",
+          "title": "College Algebra/Pre-Calculus",
+          "status": "Completed"
+        }
+      ]
+    },
+    {
+      "category": "Mechanical design & manufacturing",
+      "courses": [
+        {
+          "term": "Fall 2024",
+          "code": "MECH 1000",
+          "title": "Intro Design & Prototyping",
+          "status": "Completed"
+        },
+        {
+          "term": "Fall 2024",
+          "code": "MECH 1005",
+          "title": "Intro Design & Prototyping Lab",
+          "status": "Completed"
+        },
+        {
+          "term": "Spring 2026",
+          "code": "MECH 1100",
+          "title": "Manufacturing",
+          "status": "Completed"
+        },
+        {
+          "term": "Spring 2026",
+          "code": "MECH 1150",
+          "title": "Prototyping Techniques",
+          "status": "Completed"
+        }
+      ]
+    },
+    {
+      "category": "Computer science & programming",
+      "courses": [
+        {
+          "term": "Fall 2016",
+          "code": "CS 1400",
+          "title": "Fundamentals of Programming",
+          "status": "Completed"
+        },
+        {
+          "term": "Spring 2017",
+          "code": "CS 1410",
+          "title": "Object Oriented Programming",
+          "status": "Completed"
+        },
+        {
+          "term": "Spring 2025",
+          "code": "MECH 1200",
+          "title": "Coding",
+          "status": "Completed"
+        },
+        {
+          "term": "Spring 2025",
+          "code": "MECH 1205",
+          "title": "Coding Lab",
+          "status": "Completed"
+        }
+      ]
+    },
+    {
+      "category": "Science",
+      "courses": [
+        {
+          "term": "Spring 2025",
+          "code": "CHEM 1215",
+          "title": "Principles of Chemistry I Lab",
+          "status": "Completed"
+        },
+        {
+          "term": "Fall 2015",
+          "code": "BIOL 1010",
+          "title": "General Biology",
+          "status": "Completed"
+        }
+      ]
+    }
+  ]
+}
