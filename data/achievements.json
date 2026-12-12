@@ -1,0 +1,33 @@
+[
+  {
+    "title": "1st Place",
+    "organization": "SkillsUSA \u2014 Utah State Competition",
+    "description": "Gold medal in Electronics Technology (2017).",
+    "tone": "gold",
+    "number": "01"
+  },
+  {
+    "title": "9th Place",
+    "organization": "SkillsUSA \u2014 National Competition",
+    "description": "Ninth nationally in Electronics Technology (2017).",
+    "tone": "cyan",
+    "number": "02"
+  },
+  {
+    "title": "Eagle Scout",
+    "organization": "Boy Scouts of America (BSA)",
+    "description": "Led a chair painting service project for a local church, coordinating approximately 30 volunteers across four separate work groups: masking, painting, organizing finished chairs and transporting chairs between locations.",
+    "tone": "silver",
+    "number": "03",
+    "metrics": [
+      {
+        "value": "~30",
+        "label": "Volunteers"
+      },
+      {
+        "value": "04",
+        "label": "Work groups"
+      }
+    ]
+  }
+]
