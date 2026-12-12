@@ -1,25 +1,27 @@
 {
   "gpa": "3.38",
-  "gpaLabel": "APE degree audit GPA \u00b7 December 2026",
+  "gpaLabel": "APE degree audit GPA · December 2026",
   "graduation": "2029",
   "upcomingTerm": "Spring 2027",
-  "upcomingStatus": "Planned",
+  "upcomingStatus": "Registered",
   "upcoming": [
     {
       "title": "Advanced PLC Programming",
       "courses": [
         {
           "code": "MTRN 2350",
-          "title": "Advanced PLC Programming",
-          "credits": 2
+          "title": "Advanced PLC Programming and Applications",
+          "credits": 2,
+          "description": "Advanced program structure, specialized industrial control applications, debugging, simplification, networking and operator interfaces."
         },
         {
           "code": "MTRN 2355",
-          "title": "Advanced PLC Programming Lab",
-          "credits": 2
+          "title": "Advanced PLC Programming and Applications Lab",
+          "credits": 2,
+          "description": "Implementing and debugging complex control programs, PLC network communication and analog measurement and scaling."
         }
       ],
-      "description": "Industrial automation and advanced control programming."
+      "description": "Lecture and laboratory coursework planned for the upcoming semester."
     },
     {
       "title": "Sensors & Actuators",
@@ -27,10 +29,17 @@
         {
           "code": "MECH 2250",
           "title": "Sensors & Actuators",
-          "credits": 3
+          "credits": 3,
+          "description": "Data acquisition, signal conditioning, uncertainty analysis, Fourier transforms, actuator control and IoT applications, culminating in a public design project."
+        },
+        {
+          "code": "MECH 2255",
+          "credits": 1,
+          "title": "Sensors & Actuators Lab",
+          "description": "Measurement and processing of physical quantities using data acquisition equipment, and team prototyping of an IoT-enabled system."
         }
       ],
-      "description": "Sensing, instrumentation and actuation."
+      "description": "Lecture and laboratory coursework planned for the upcoming semester."
     },
     {
       "title": "Fluid Power Systems",
@@ -38,15 +47,17 @@
         {
           "code": "MTRN 3400",
           "title": "Fluid Power Systems",
-          "credits": 1
+          "credits": 1,
+          "description": "Hydraulic and pneumatic principles, component selection, system design, installation, control and maintenance."
         },
         {
           "code": "MTRN 3405",
           "title": "Fluid Power Systems Lab",
-          "credits": 2
+          "credits": 2,
+          "description": "Designing, assembling, programming and troubleshooting automated fluid power systems using commercial components."
         }
       ],
-      "description": "Hydraulic and pneumatic systems."
+      "description": "Lecture and laboratory coursework planned for the upcoming semester."
     },
     {
       "title": "College Physics I",
@@ -54,15 +65,17 @@
         {
           "code": "PHYS 2010",
           "title": "College Physics I",
-          "credits": 4
+          "credits": 4,
+          "description": "Mechanics, heat and sound, including kinematics, Newtonian dynamics, conservation laws, rotation and wave motion."
         },
         {
           "code": "PHYS 2015",
           "title": "College Physics I Lab",
-          "credits": 1
+          "credits": 1,
+          "description": "Practical application of physics principles to real-world situations."
         }
       ],
-      "description": "Physical foundations for engineering analysis."
+      "description": "Lecture and laboratory coursework planned for the upcoming semester."
     }
   ],
   "completed": [
@@ -70,28 +83,28 @@
       "category": "Industrial automation & controls",
       "courses": [
         {
-          "term": "Fall 2026",
           "code": "MTRN 2300",
-          "title": "Intro to PLCs",
-          "status": "Completed"
+          "title": "Introduction to Programmable Logic Controllers",
+          "status": "Completed",
+          "description": "PLC hardware, ladder logic, digital and analog I/O, machine and operator interfaces, installation and maintenance."
         },
         {
-          "term": "Fall 2026",
           "code": "MTRN 2305",
-          "title": "Intro to PLCs Lab",
-          "status": "Completed"
+          "title": "Introduction to Programmable Logic Controllers Lab",
+          "status": "Completed",
+          "description": "Hands-on ladder logic programming, installation and troubleshooting of PLC-controlled mechatronic systems."
         },
         {
-          "term": "Fall 2026",
           "code": "MTRN 2200",
-          "title": "Industrial Wiring",
-          "status": "Completed"
+          "title": "Industrial Wiring for Automated Systems",
+          "status": "Completed",
+          "description": "Industrial electrical standards and interpretation of national and international electrical codes."
         },
         {
-          "term": "Fall 2026",
           "code": "MTRN 2205",
-          "title": "Industrial Wiring Lab",
-          "status": "Completed"
+          "title": "Industrial Wiring for Automated Systems Lab",
+          "status": "Completed",
+          "description": "Electrical schematic development, installation requirements and troubleshooting using applicable electrical codes."
         }
       ]
     },
@@ -99,37 +112,34 @@
       "category": "Electrical engineering & mathematics",
       "courses": [
         {
-          "term": "Fall 2026",
           "code": "ECE 2210",
           "title": "Circuits I",
-          "status": "Grade pending"
+          "status": "Coursework finished; grade pending",
+          "description": "DC and AC analog circuit analysis, impedance, transients, diodes, transistors, operational amplifiers, transformers and circuit simulation."
         },
         {
-          "term": "Fall 2026",
           "code": "ECE 2215",
           "title": "Circuits I Lab",
-          "status": "Completed"
+          "status": "Completed",
+          "description": "Building and analyzing circuits using oscilloscopes, power supplies, function generators and digital multimeters."
         },
         {
-          "term": "Fall 2026",
           "code": "ENGR 2050",
-          "title": "Engineering Math",
-          "status": "Completed"
+          "title": "Fundamentals of Engineering Mathematics",
+          "status": "Completed",
+          "description": "Engineering applications of calculus, vectors, linear algebra and basic differential equations for physical systems."
         },
         {
-          "term": "Spring 2026",
           "code": "MATH 1210",
           "title": "Calculus I",
           "status": "Completed"
         },
         {
-          "term": "Fall 2024",
           "code": "MATH 1060",
           "title": "Trigonometry",
           "status": "Completed"
         },
         {
-          "term": "Spring 2024",
           "code": "MATH 1050",
           "title": "College Algebra/Pre-Calculus",
           "status": "Completed"
@@ -140,25 +150,21 @@
       "category": "Mechanical design & manufacturing",
       "courses": [
         {
-          "term": "Fall 2024",
           "code": "MECH 1000",
           "title": "Intro Design & Prototyping",
           "status": "Completed"
         },
         {
-          "term": "Fall 2024",
           "code": "MECH 1005",
           "title": "Intro Design & Prototyping Lab",
           "status": "Completed"
         },
         {
-          "term": "Spring 2026",
           "code": "MECH 1100",
           "title": "Manufacturing",
           "status": "Completed"
         },
         {
-          "term": "Spring 2026",
           "code": "MECH 1150",
           "title": "Prototyping Techniques",
           "status": "Completed"
@@ -169,25 +175,21 @@
       "category": "Computer science & programming",
       "courses": [
         {
-          "term": "Fall 2016",
           "code": "CS 1400",
           "title": "Fundamentals of Programming",
           "status": "Completed"
         },
         {
-          "term": "Spring 2017",
           "code": "CS 1410",
           "title": "Object Oriented Programming",
           "status": "Completed"
         },
         {
-          "term": "Spring 2025",
           "code": "MECH 1200",
           "title": "Coding",
           "status": "Completed"
         },
         {
-          "term": "Spring 2025",
           "code": "MECH 1205",
           "title": "Coding Lab",
           "status": "Completed"
@@ -198,13 +200,11 @@
       "category": "Science",
       "courses": [
         {
-          "term": "Spring 2025",
           "code": "CHEM 1215",
           "title": "Principles of Chemistry I Lab",
           "status": "Completed"
         },
         {
-          "term": "Fall 2015",
           "code": "BIOL 1010",
           "title": "General Biology",
           "status": "Completed"
